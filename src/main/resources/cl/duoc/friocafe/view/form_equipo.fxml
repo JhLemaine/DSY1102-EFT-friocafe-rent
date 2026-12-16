@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.friocafe.controller.FormEquipoController"
+      spacing="12" prefWidth="460" styleClass="form-pane">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+
+    <Label text="Datos del Equipo" styleClass="section-title"/>
+    <GridPane hgap="10" vgap="8">
+        <Label text="Tipo Equipo:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbTipo" prefWidth="220" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Código (CON/CAF-0000):" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCodigo" promptText="Ej: CON-1001" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Marca:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtMarca" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Modelo:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtModelo" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Días Arriendo (1-365):" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtDias" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Estado:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbEstado" prefWidth="220" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <Separator/>
+    <Label text="Especificaciones Técnicas (Según Tipo)" styleClass="section-title"/>
+    <GridPane hgap="10" vgap="8">
+        <Label text="Capacidad Litros (100-1000):" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtLitros" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Tipo Puerta:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbPuerta" prefWidth="220" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Boquillas Café (1-4):" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtBoquillas" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Molinillo Integrado:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <CheckBox fx:id="chkMolinillo" text="Sí, incluye molinillo" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <Separator/>
+    <Label text="Datos del Cliente" styleClass="section-title"/>
+    <GridPane hgap="10" vgap="8">
+        <Label text="Cliente Existente:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbClienteExistente" promptText="Opcional: seleccionar..." prefWidth="220" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="RUT (12345678-9):" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtRutCliente" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Nombre Completo:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNombreCliente" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Teléfono (9 dígitos):" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtTelefonoCliente" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#onCancelar" styleClass="btn-secondary"/>
+        <Button text="Guardar" onAction="#onGuardar" styleClass="btn-primary"/>
+    </HBox>
+</VBox>

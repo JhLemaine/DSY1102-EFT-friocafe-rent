@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.friocafe.controller.MainController" styleClass="root-pane">
+    <top>
+        <VBox spacing="10" styleClass="header-box">
+            <padding><Insets top="15" right="20" bottom="15" left="20"/></padding>
+            <Label text="Frío Café Rent — Gestión de Arriendos" styleClass="title-label"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="txtBuscar" promptText="Buscar por código, RUT o cliente..." prefWidth="320"/>
+                <ComboBox fx:id="cmbFiltroTipo" prefWidth="150"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="+ Nuevo Arriendo" onAction="#onNuevoEquipo" styleClass="btn-primary"/>
+                <Button text="Editar" onAction="#onEditarEquipo" styleClass="btn-secondary"/>
+                <Button text="Eliminar" onAction="#onEliminarEquipo" styleClass="btn-danger"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaEquipos">
+            <columns>
+                <TableColumn fx:id="colCodigo" text="Código" prefWidth="100"/>
+                <TableColumn fx:id="colTipo" text="Tipo" prefWidth="110"/>
+                <TableColumn fx:id="colEquipo" text="Marca / Modelo" prefWidth="180"/>
+                <TableColumn fx:id="colCliente" text="Cliente" prefWidth="240"/>
+                <TableColumn fx:id="colEstado" text="Estado" prefWidth="130"/>
+                <TableColumn fx:id="colCosto" text="Costo Arriendo" prefWidth="140"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="25" alignment="CENTER_RIGHT" styleClass="footer-box">
+            <padding><Insets top="10" right="20" bottom="10" left="20"/></padding>
+            <Label fx:id="lblTotalRegistros" text="Equipos mostrados: 0" styleClass="indicator-label"/>
+            <Label fx:id="lblSumaValores" text="Total Arriendos: $0" styleClass="indicator-label"/>
+        </HBox>
+    </bottom>
+</BorderPane>

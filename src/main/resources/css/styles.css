@@ -1,0 +1,51 @@
+.root-pane, .form-pane {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #F4F6F8;
+}
+
+.header-box {
+    -fx-background-color: #2C3E50;
+}
+
+.title-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.section-title {
+    -fx-text-fill: #4E342E;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.footer-box {
+    -fx-background-color: #E0E6ED;
+}
+
+.indicator-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2C3E50;
+}
+
+.btn-primary {
+    -fx-background-color: #1E88E5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.btn-secondary {
+    -fx-background-color: #6D4C41;
+    -fx-text-fill: white;
+}
+
+.btn-danger {
+    -fx-background-color: #D32F2F;
+    -fx-text-fill: white;
+}
+
+/* Estilos visuales por estado en TableView (Variante I2) */
+.estado-disponible { -fx-background-color: #E8F5E9; }
+.estado-arrendado  { -fx-background-color: #E3F2FD; }
+.estado-mantencion { -fx-background-color: #FFF3E0; }
+.estado-devuelto   { -fx-background-color: #ECEFF1; }
